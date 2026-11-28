@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-11-28T18:27:54.206Z",
+  "actualizadoEn": "2026-11-28T23:50:41.517Z",
   "ok": true,
   "paises": [
     {
@@ -18,14 +18,14 @@
       "usuarios": 5
     },
     {
-      "codigo": "SG",
-      "pais": "Singapore",
+      "codigo": "BR",
+      "pais": "Brazil",
       "usuarios": 4
     },
     {
-      "codigo": "BR",
-      "pais": "Brazil",
-      "usuarios": 3
+      "codigo": "SG",
+      "pais": "Singapore",
+      "usuarios": 4
     },
     {
       "codigo": "FR",
@@ -35,6 +35,11 @@
     {
       "codigo": "RO",
       "pais": "Romania",
+      "usuarios": 3
+    },
+    {
+      "codigo": "TN",
+      "pais": "Tunisia",
       "usuarios": 3
     },
     {
@@ -53,13 +58,13 @@
       "usuarios": 2
     },
     {
-      "codigo": "TN",
-      "pais": "Tunisia",
+      "codigo": "TR",
+      "pais": "Türkiye",
       "usuarios": 2
     },
     {
-      "codigo": "TR",
-      "pais": "Türkiye",
+      "codigo": "GB",
+      "pais": "United Kingdom",
       "usuarios": 2
     },
     {
@@ -78,6 +83,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "AZ",
+      "pais": "Azerbaijan",
+      "usuarios": 1
+    },
+    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -86,18 +96,13 @@
       "codigo": "TH",
       "pais": "Thailand",
       "usuarios": 1
-    },
-    {
-      "codigo": "GB",
-      "pais": "United Kingdom",
-      "usuarios": 1
     }
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 6,
-    "total": 279,
-    "ultimos30Dias": 62,
-    "ultimos7Dias": 35
+    "hoy": 10,
+    "total": 283,
+    "ultimos30Dias": 66,
+    "ultimos7Dias": 39
   }
 }
