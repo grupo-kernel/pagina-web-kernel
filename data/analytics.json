@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-11-29T04:07:17.282Z",
+  "actualizadoEn": "2026-11-29T13:16:03.848Z",
   "ok": true,
   "paises": [
     {
@@ -88,6 +88,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "HK",
+      "pais": "Hong Kong",
+      "usuarios": 1
+    },
+    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -100,9 +105,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 286,
-    "ultimos30Dias": 69,
-    "ultimos7Dias": 41
+    "hoy": 1,
+    "total": 287,
+    "ultimos30Dias": 70,
+    "ultimos7Dias": 42
   }
 }
