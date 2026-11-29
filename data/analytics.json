@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-11-29T13:16:03.848Z",
+  "actualizadoEn": "2026-11-29T21:23:20.189Z",
   "ok": true,
   "paises": [
     {
@@ -41,6 +41,11 @@
       "codigo": "TN",
       "pais": "Tunisia",
       "usuarios": 3
+    },
+    {
+      "codigo": "HK",
+      "pais": "Hong Kong",
+      "usuarios": 2
     },
     {
       "codigo": "JO",
@@ -88,11 +93,6 @@
       "usuarios": 1
     },
     {
-      "codigo": "HK",
-      "pais": "Hong Kong",
-      "usuarios": 1
-    },
-    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -105,9 +105,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 1,
-    "total": 287,
-    "ultimos30Dias": 70,
-    "ultimos7Dias": 42
+    "hoy": 3,
+    "total": 288,
+    "ultimos30Dias": 71,
+    "ultimos7Dias": 44
   }
 }
