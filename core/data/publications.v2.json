@@ -2,7 +2,7 @@
   "schema_version": 2,
   "status": "candidate-not-active",
   "generated_from": "data/publications.json",
-  "generated_at": "2026-10-26T14:24:50Z",
+  "generated_at": "2026-11-30T20:23:24Z",
   "counting_method": "DOI normalizado; si no existe DOI, identificador OpenAlex o título normalizado + año",
   "coverage_note": "Registros públicos recuperados por ORCID desde Crossref y, cuando existen credenciales configuradas, ORCID Public API y OpenAlex.",
   "profile_metrics": {
@@ -18,16 +18,58 @@
     }
   },
   "summary": {
-    "source_records": 163,
-    "unique_records": 163,
+    "source_records": 164,
+    "unique_records": 164,
     "duplicate_records_removed": 0,
     "researchers_with_records": 7,
-    "latest_year": 2026,
-    "records_with_doi": 163,
+    "latest_year": 2027,
+    "records_with_doi": 164,
     "records_without_doi": 0,
     "records_with_quartile": 69
   },
   "records": [
+    {
+      "id": "doi:10.1016/j.jmaa.2026.131263",
+      "status": "published",
+      "type": "journal-article",
+      "title": "A new harmonic mean-based iterative scheme for computing generalized inverses",
+      "bibliographic": {
+        "journal": "Journal of Mathematical Analysis and Applications",
+        "publication_date": "2027-04-01",
+        "year": 2027,
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "article_number": null,
+        "issn": [
+          "0022-247X"
+        ]
+      },
+      "identifiers": {
+        "doi": "10.1016/j.jmaa.2026.131263",
+        "openalex": null,
+        "url": "https://doi.org/10.1016/j.jmaa.2026.131263"
+      },
+      "authors": [
+        "Alicia Cordero",
+        "Elaine Segura",
+        "Arleen Ledesma",
+        "Juan R. Torregrosa",
+        "Maria P. Vassileva"
+      ],
+      "researcher_ids": [
+        "alicia-cordero",
+        "juan-torregrosa"
+      ],
+      "provenance": {
+        "display_source": "Crossref",
+        "import_source": "crossref",
+        "imported_at": "2026-11-30T20:23:24Z"
+      },
+      "metrics": {
+        "quartile": null
+      }
+    },
     {
       "id": "doi:10.1016/j.apnum.2026.06.004",
       "status": "published",
@@ -62,7 +104,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -105,7 +147,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -158,7 +200,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -208,7 +250,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -260,7 +302,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -309,7 +351,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -359,7 +401,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -407,7 +449,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -456,7 +498,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -497,7 +539,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -548,7 +590,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -588,7 +630,7 @@
       "provenance": {
         "display_source": "RIUNET/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -638,7 +680,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -688,7 +730,7 @@
       "provenance": {
         "display_source": "RIUNET/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -729,7 +771,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -777,7 +819,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -818,7 +860,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -853,7 +895,7 @@
       "provenance": {
         "display_source": "DOI/Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -893,7 +935,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -935,7 +977,7 @@
       "provenance": {
         "display_source": "RIUNET/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -984,7 +1026,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1026,7 +1068,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref/RIUNET / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1075,7 +1117,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1118,7 +1160,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1160,7 +1202,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1209,7 +1251,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1251,7 +1293,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1295,7 +1337,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1344,7 +1386,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1385,7 +1427,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1435,7 +1477,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1486,7 +1528,7 @@
       "provenance": {
         "display_source": "DOI/MDPI / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1529,7 +1571,7 @@
       "provenance": {
         "display_source": "DOI/Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1564,7 +1606,7 @@
       "provenance": {
         "display_source": "DOI/Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1605,7 +1647,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1647,7 +1689,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1698,7 +1740,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1747,7 +1789,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1789,7 +1831,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1838,7 +1880,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -1888,7 +1930,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1930,7 +1972,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -1971,7 +2013,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2012,7 +2054,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2053,7 +2095,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2101,7 +2143,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2142,7 +2184,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2191,7 +2233,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2233,7 +2275,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2275,7 +2317,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2325,7 +2367,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2366,7 +2408,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2416,7 +2458,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2464,7 +2506,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2505,7 +2547,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2546,7 +2588,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2587,7 +2629,7 @@
       "provenance": {
         "display_source": "ORCID/Crossref / Crossref",
         "import_source": "curated",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2637,7 +2679,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2678,7 +2720,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2726,7 +2768,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2776,7 +2818,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2824,7 +2866,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2865,7 +2907,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2904,7 +2946,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -2945,7 +2987,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -2993,7 +3035,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3032,7 +3074,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3080,7 +3122,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3129,7 +3171,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3170,7 +3212,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3219,7 +3261,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3261,7 +3303,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3309,7 +3351,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3357,7 +3399,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3406,7 +3448,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3455,7 +3497,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3496,7 +3538,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3545,7 +3587,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3585,7 +3627,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3633,7 +3675,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3674,7 +3716,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3723,7 +3765,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3764,7 +3806,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3812,7 +3854,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3861,7 +3903,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -3909,7 +3951,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3950,7 +3992,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -3991,7 +4033,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4041,7 +4083,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4082,7 +4124,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4131,7 +4173,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4180,7 +4222,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4221,7 +4263,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4270,7 +4312,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4319,7 +4361,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4360,7 +4402,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4408,7 +4450,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4456,7 +4498,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4495,7 +4537,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4535,7 +4577,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4584,7 +4626,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4633,7 +4675,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4682,7 +4724,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4723,7 +4765,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4763,7 +4805,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4805,7 +4847,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4845,7 +4887,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -4885,7 +4927,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4934,7 +4976,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -4983,7 +5025,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5023,7 +5065,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5064,7 +5106,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5104,7 +5146,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5146,7 +5188,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5186,7 +5228,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5228,7 +5270,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5268,7 +5310,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -5315,7 +5357,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5355,7 +5397,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5398,7 +5440,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5439,7 +5481,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5480,7 +5522,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5520,7 +5562,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5558,7 +5600,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5598,7 +5640,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5638,7 +5680,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5679,7 +5721,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5719,7 +5761,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -5767,7 +5809,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -5815,7 +5857,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -5864,7 +5906,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5908,7 +5950,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5950,7 +5992,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -5992,7 +6034,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6032,7 +6074,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6074,7 +6116,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6115,7 +6157,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6163,7 +6205,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6212,7 +6254,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6255,7 +6297,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6294,7 +6336,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6342,7 +6384,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6381,7 +6423,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6421,7 +6463,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6469,7 +6511,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6517,7 +6559,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6565,7 +6607,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6615,7 +6657,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6653,7 +6695,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6692,7 +6734,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6734,7 +6776,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6774,7 +6816,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6815,7 +6857,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": {
@@ -6864,7 +6906,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6903,7 +6945,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6944,7 +6986,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -6987,7 +7029,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7028,7 +7070,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7069,7 +7111,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7110,7 +7152,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7150,7 +7192,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7193,7 +7235,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null
@@ -7234,7 +7276,7 @@
       "provenance": {
         "display_source": "Crossref",
         "import_source": "crossref",
-        "imported_at": "2026-10-26T14:24:50Z"
+        "imported_at": "2026-11-30T20:23:24Z"
       },
       "metrics": {
         "quartile": null

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-26T14:24:50Z",
+  "generated_at": "2026-11-30T20:23:24Z",
   "catalog_status": "automated",
   "counting_method": "DOI normalizado; si no existe DOI, identificador OpenAlex o título normalizado + año",
   "coverage_note": "Registros públicos recuperados por ORCID desde Crossref y, cuando existen credenciales configuradas, ORCID Public API y OpenAlex.",
@@ -17,13 +17,39 @@
     }
   },
   "summary": {
-    "unique_catalog_records": 163,
+    "unique_catalog_records": 164,
     "researchers_with_records": 7,
-    "latest_year": 2026,
+    "latest_year": 2027,
     "sync_successes": 2,
     "sync_warnings": 0
   },
   "records": [
+    {
+      "doi": "10.1016/j.jmaa.2026.131263",
+      "title": "A new harmonic mean-based iterative scheme for computing generalized inverses",
+      "journal": "Journal of Mathematical Analysis and Applications",
+      "publication_date": "2027-04-01",
+      "year": 2027,
+      "type": "journal-article",
+      "authors": [
+        "Alicia Cordero",
+        "Elaine Segura",
+        "Arleen Ledesma",
+        "Juan R. Torregrosa",
+        "Maria P. Vassileva"
+      ],
+      "researcher_ids": [
+        "alicia-cordero",
+        "juan-torregrosa"
+      ],
+      "source": "Crossref",
+      "url": "https://doi.org/10.1016/j.jmaa.2026.131263",
+      "import_source": "crossref",
+      "issn": [
+        "0022-247X"
+      ],
+      "quartile": null
+    },
     {
       "doi": "10.1016/j.apnum.2026.06.004",
       "title": "Efficient solution of convection-dominated and diffusion-reaction problems via a novel eighth-order iterative method",
