@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-11-30T02:46:51.502Z",
+  "actualizadoEn": "2026-11-30T12:28:55.151Z",
   "ok": true,
   "paises": [
     {
@@ -93,6 +93,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "IN",
+      "pais": "India",
+      "usuarios": 1
+    },
+    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -105,9 +110,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 4,
-    "total": 289,
-    "ultimos30Dias": 72,
-    "ultimos7Dias": 45
+    "hoy": 1,
+    "total": 290,
+    "ultimos30Dias": 73,
+    "ultimos7Dias": 40
   }
 }
