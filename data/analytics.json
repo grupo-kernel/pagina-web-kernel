@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-05T01:06:03.738Z",
+  "actualizadoEn": "2026-12-05T08:58:29.033Z",
   "ok": true,
   "paises": [
     {
@@ -10,7 +10,7 @@
     {
       "codigo": "DO",
       "pais": "Dominican Republic",
-      "usuarios": 13
+      "usuarios": 12
     },
     {
       "codigo": "BR",
@@ -120,9 +120,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 5,
+    "hoy": 0,
     "total": 312,
-    "ultimos30Dias": 90,
-    "ultimos7Dias": 42
+    "ultimos30Dias": 89,
+    "ultimos7Dias": 29
   }
 }
