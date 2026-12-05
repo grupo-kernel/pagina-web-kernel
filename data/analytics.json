@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-04T18:20:00.641Z",
+  "actualizadoEn": "2026-12-05T01:06:03.738Z",
   "ok": true,
   "paises": [
     {
@@ -120,9 +120,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 4,
+    "hoy": 5,
     "total": 312,
     "ultimos30Dias": 90,
-    "ultimos7Dias": 41
+    "ultimos7Dias": 42
   }
 }
