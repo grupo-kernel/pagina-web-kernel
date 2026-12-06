@@ -1,16 +1,16 @@
 {
-  "actualizadoEn": "2026-12-06T13:19:43.648Z",
+  "actualizadoEn": "2026-12-06T21:23:32.588Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 20
+      "usuarios": 21
     },
     {
       "codigo": "BR",
       "pais": "Brazil",
-      "usuarios": 11
+      "usuarios": 13
     },
     {
       "codigo": "DO",
@@ -120,9 +120,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 1,
-    "total": 315,
-    "ultimos30Dias": 91,
-    "ultimos7Dias": 29
+    "hoy": 4,
+    "total": 318,
+    "ultimos30Dias": 94,
+    "ultimos7Dias": 32
   }
 }
