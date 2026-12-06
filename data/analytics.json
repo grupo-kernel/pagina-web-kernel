@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-06T04:07:48.566Z",
+  "actualizadoEn": "2026-12-06T13:19:43.648Z",
   "ok": true,
   "paises": [
     {
@@ -33,6 +33,11 @@
       "usuarios": 4
     },
     {
+      "codigo": "GB",
+      "pais": "United Kingdom",
+      "usuarios": 4
+    },
+    {
       "codigo": "VE",
       "pais": "Venezuela",
       "usuarios": 4
@@ -55,11 +60,6 @@
     {
       "codigo": "TN",
       "pais": "Tunisia",
-      "usuarios": 3
-    },
-    {
-      "codigo": "GB",
-      "pais": "United Kingdom",
       "usuarios": 3
     },
     {
@@ -120,9 +120,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 314,
-    "ultimos30Dias": 90,
-    "ultimos7Dias": 28
+    "hoy": 1,
+    "total": 315,
+    "ultimos30Dias": 91,
+    "ultimos7Dias": 29
   }
 }
