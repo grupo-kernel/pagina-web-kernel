@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-05T23:27:38.089Z",
+  "actualizadoEn": "2026-12-06T04:07:48.566Z",
   "ok": true,
   "paises": [
     {
@@ -8,13 +8,13 @@
       "usuarios": 20
     },
     {
-      "codigo": "DO",
-      "pais": "Dominican Republic",
-      "usuarios": 12
-    },
-    {
       "codigo": "BR",
       "pais": "Brazil",
+      "usuarios": 11
+    },
+    {
+      "codigo": "DO",
+      "pais": "Dominican Republic",
       "usuarios": 11
     },
     {
@@ -120,9 +120,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 2,
+    "hoy": 0,
     "total": 314,
-    "ultimos30Dias": 91,
-    "ultimos7Dias": 31
+    "ultimos30Dias": 90,
+    "ultimos7Dias": 28
   }
 }
