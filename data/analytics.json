@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-06T21:23:32.588Z",
+  "actualizadoEn": "2026-12-07T12:06:17.461Z",
   "ok": true,
   "paises": [
     {
@@ -103,6 +103,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "CA",
+      "pais": "Canada",
+      "usuarios": 1
+    },
+    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -120,9 +125,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 4,
-    "total": 318,
-    "ultimos30Dias": 94,
-    "ultimos7Dias": 32
+    "hoy": 1,
+    "total": 319,
+    "ultimos30Dias": 95,
+    "ultimos7Dias": 28
   }
 }
