@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-07T12:06:17.461Z",
+  "actualizadoEn": "2026-12-08T01:53:43.678Z",
   "ok": true,
   "paises": [
     {
@@ -121,13 +121,18 @@
       "codigo": "TH",
       "pais": "Thailand",
       "usuarios": 1
+    },
+    {
+      "codigo": "UA",
+      "pais": "Ukraine",
+      "usuarios": 1
     }
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 1,
-    "total": 319,
-    "ultimos30Dias": 95,
-    "ultimos7Dias": 28
+    "hoy": 2,
+    "total": 320,
+    "ultimos30Dias": 96,
+    "ultimos7Dias": 29
   }
 }
