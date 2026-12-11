@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-10T10:53:31.995Z",
+  "actualizadoEn": "2026-12-11T03:57:35.727Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 25
+      "usuarios": 28
     },
     {
       "codigo": "BR",
@@ -118,6 +118,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "ZA",
+      "pais": "South Africa",
+      "usuarios": 1
+    },
+    {
       "codigo": "TW",
       "pais": "Taiwan",
       "usuarios": 1
@@ -135,9 +140,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 330,
-    "ultimos30Dias": 101,
-    "ultimos7Dias": 24
+    "hoy": 4,
+    "total": 334,
+    "ultimos30Dias": 105,
+    "ultimos7Dias": 28
   }
 }
