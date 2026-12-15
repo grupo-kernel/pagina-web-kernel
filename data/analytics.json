@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-14T06:34:34.962Z",
+  "actualizadoEn": "2026-12-15T02:39:31.619Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 34
+      "usuarios": 35
     },
     {
       "codigo": "BR",
@@ -15,7 +15,7 @@
     {
       "codigo": "DO",
       "pais": "Dominican Republic",
-      "usuarios": 11
+      "usuarios": 12
     },
     {
       "codigo": "IN",
@@ -48,6 +48,11 @@
       "usuarios": 4
     },
     {
+      "codigo": "FR",
+      "pais": "France",
+      "usuarios": 3
+    },
+    {
       "codigo": "DE",
       "pais": "Germany",
       "usuarios": 3
@@ -65,11 +70,6 @@
     {
       "codigo": "AR",
       "pais": "Argentina",
-      "usuarios": 2
-    },
-    {
-      "codigo": "FR",
-      "pais": "France",
       "usuarios": 2
     },
     {
@@ -103,8 +103,18 @@
       "usuarios": 1
     },
     {
+      "codigo": "BD",
+      "pais": "Bangladesh",
+      "usuarios": 1
+    },
+    {
       "codigo": "CA",
       "pais": "Canada",
+      "usuarios": 1
+    },
+    {
+      "codigo": "CO",
+      "pais": "Colombia",
       "usuarios": 1
     },
     {
@@ -145,9 +155,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 347,
-    "ultimos30Dias": 118,
-    "ultimos7Dias": 27
+    "hoy": 6,
+    "total": 352,
+    "ultimos30Dias": 123,
+    "ultimos7Dias": 32
   }
 }
