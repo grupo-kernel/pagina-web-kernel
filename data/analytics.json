@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-16T09:48:30.728Z",
+  "actualizadoEn": "2026-12-16T19:41:49.541Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 39
+      "usuarios": 41
     },
     {
       "codigo": "BR",
@@ -73,6 +73,11 @@
       "usuarios": 2
     },
     {
+      "codigo": "CO",
+      "pais": "Colombia",
+      "usuarios": 2
+    },
+    {
       "codigo": "JO",
       "pais": "Jordan",
       "usuarios": 2
@@ -118,11 +123,6 @@
       "usuarios": 1
     },
     {
-      "codigo": "CO",
-      "pais": "Colombia",
-      "usuarios": 1
-    },
-    {
       "codigo": "MG",
       "pais": "Madagascar",
       "usuarios": 1
@@ -160,9 +160,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 1,
-    "total": 358,
-    "ultimos30Dias": 129,
-    "ultimos7Dias": 30
+    "hoy": 4,
+    "total": 361,
+    "ultimos30Dias": 132,
+    "ultimos7Dias": 33
   }
 }
