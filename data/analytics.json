@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-17T01:02:44.586Z",
+  "actualizadoEn": "2026-12-17T07:11:29.170Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 43
+      "usuarios": 44
     },
     {
       "codigo": "BR",
@@ -15,7 +15,7 @@
     {
       "codigo": "DO",
       "pais": "Dominican Republic",
-      "usuarios": 12
+      "usuarios": 10
     },
     {
       "codigo": "GB",
@@ -165,9 +165,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 8,
-    "total": 365,
+    "hoy": 1,
+    "total": 366,
     "ultimos30Dias": 136,
-    "ultimos7Dias": 37
+    "ultimos7Dias": 33
   }
 }
