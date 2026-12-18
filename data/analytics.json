@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-18T07:24:55.285Z",
+  "actualizadoEn": "2026-12-18T14:08:12.084Z",
   "ok": true,
   "paises": [
     {
@@ -23,6 +23,11 @@
       "usuarios": 7
     },
     {
+      "codigo": "HK",
+      "pais": "Hong Kong",
+      "usuarios": 6
+    },
+    {
       "codigo": "IN",
       "pais": "India",
       "usuarios": 6
@@ -30,11 +35,6 @@
     {
       "codigo": "FR",
       "pais": "France",
-      "usuarios": 5
-    },
-    {
-      "codigo": "HK",
-      "pais": "Hong Kong",
       "usuarios": 5
     },
     {
@@ -165,9 +165,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 371,
-    "ultimos30Dias": 137,
-    "ultimos7Dias": 33
+    "hoy": 1,
+    "total": 372,
+    "ultimos30Dias": 138,
+    "ultimos7Dias": 34
   }
 }
