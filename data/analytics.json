@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-19T06:56:20.286Z",
+  "actualizadoEn": "2026-12-19T12:52:07.026Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 45
+      "usuarios": 46
     },
     {
       "codigo": "BR",
@@ -165,9 +165,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 373,
-    "ultimos30Dias": 137,
-    "ultimos7Dias": 32
+    "hoy": 1,
+    "total": 374,
+    "ultimos30Dias": 138,
+    "ultimos7Dias": 33
   }
 }
