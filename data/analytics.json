@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-20T01:54:40.587Z",
+  "actualizadoEn": "2026-12-20T07:13:19.862Z",
   "ok": true,
   "paises": [
     {
@@ -23,11 +23,6 @@
       "usuarios": 8
     },
     {
-      "codigo": "FR",
-      "pais": "France",
-      "usuarios": 6
-    },
-    {
       "codigo": "HK",
       "pais": "Hong Kong",
       "usuarios": 6
@@ -36,6 +31,11 @@
       "codigo": "IN",
       "pais": "India",
       "usuarios": 6
+    },
+    {
+      "codigo": "FR",
+      "pais": "France",
+      "usuarios": 4
     },
     {
       "codigo": "SG",
@@ -128,11 +128,6 @@
       "usuarios": 1
     },
     {
-      "codigo": "MG",
-      "pais": "Madagascar",
-      "usuarios": 1
-    },
-    {
       "codigo": "MA",
       "pais": "Morocco",
       "usuarios": 1
@@ -165,9 +160,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 2,
+    "hoy": 0,
     "total": 375,
-    "ultimos30Dias": 139,
-    "ultimos7Dias": 34
+    "ultimos30Dias": 136,
+    "ultimos7Dias": 29
   }
 }
