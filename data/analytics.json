@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-19T12:52:07.026Z",
+  "actualizadoEn": "2026-12-20T01:54:40.587Z",
   "ok": true,
   "paises": [
     {
@@ -23,6 +23,11 @@
       "usuarios": 8
     },
     {
+      "codigo": "FR",
+      "pais": "France",
+      "usuarios": 6
+    },
+    {
       "codigo": "HK",
       "pais": "Hong Kong",
       "usuarios": 6
@@ -31,11 +36,6 @@
       "codigo": "IN",
       "pais": "India",
       "usuarios": 6
-    },
-    {
-      "codigo": "FR",
-      "pais": "France",
-      "usuarios": 5
     },
     {
       "codigo": "SG",
@@ -165,9 +165,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 1,
-    "total": 374,
-    "ultimos30Dias": 138,
-    "ultimos7Dias": 33
+    "hoy": 2,
+    "total": 375,
+    "ultimos30Dias": 139,
+    "ultimos7Dias": 34
   }
 }
