@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-21T11:17:43.639Z",
+  "actualizadoEn": "2026-12-21T20:21:01.740Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 46
+      "usuarios": 47
     },
     {
       "codigo": "BR",
@@ -35,7 +35,7 @@
     {
       "codigo": "FR",
       "pais": "France",
-      "usuarios": 4
+      "usuarios": 5
     },
     {
       "codigo": "SG",
@@ -160,9 +160,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 378,
-    "ultimos30Dias": 138,
-    "ultimos7Dias": 26
+    "hoy": 2,
+    "total": 380,
+    "ultimos30Dias": 140,
+    "ultimos7Dias": 28
   }
 }
