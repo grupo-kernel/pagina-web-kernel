@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-22T16:16:09.125Z",
+  "actualizadoEn": "2026-12-22T21:35:39.696Z",
   "ok": true,
   "paises": [
     {
@@ -68,6 +68,11 @@
       "usuarios": 3
     },
     {
+      "codigo": "AR",
+      "pais": "Argentina",
+      "usuarios": 2
+    },
+    {
       "codigo": "CO",
       "pais": "Colombia",
       "usuarios": 2
@@ -100,11 +105,6 @@
     {
       "codigo": "AO",
       "pais": "Angola",
-      "usuarios": 1
-    },
-    {
-      "codigo": "AR",
-      "pais": "Argentina",
       "usuarios": 1
     },
     {
@@ -170,9 +170,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 3,
-    "total": 386,
-    "ultimos30Dias": 145,
-    "ultimos7Dias": 30
+    "hoy": 4,
+    "total": 387,
+    "ultimos30Dias": 146,
+    "ultimos7Dias": 31
   }
 }
