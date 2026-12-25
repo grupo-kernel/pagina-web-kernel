@@ -1,11 +1,11 @@
 {
-  "actualizadoEn": "2026-12-25T00:12:54.381Z",
+  "actualizadoEn": "2026-12-25T05:55:15.725Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 52
+      "usuarios": 49
     },
     {
       "codigo": "BR",
@@ -15,7 +15,7 @@
     {
       "codigo": "DO",
       "pais": "Dominican Republic",
-      "usuarios": 10
+      "usuarios": 9
     },
     {
       "codigo": "HK",
@@ -43,18 +43,8 @@
       "usuarios": 4
     },
     {
-      "codigo": "SG",
-      "pais": "Singapore",
-      "usuarios": 4
-    },
-    {
       "codigo": "ES",
       "pais": "Spain",
-      "usuarios": 4
-    },
-    {
-      "codigo": "VE",
-      "pais": "Venezuela",
       "usuarios": 4
     },
     {
@@ -65,6 +55,11 @@
     {
       "codigo": "TN",
       "pais": "Tunisia",
+      "usuarios": 3
+    },
+    {
+      "codigo": "VE",
+      "pais": "Venezuela",
       "usuarios": 3
     },
     {
@@ -83,13 +78,8 @@
       "usuarios": 2
     },
     {
-      "codigo": "PK",
-      "pais": "Pakistan",
-      "usuarios": 2
-    },
-    {
-      "codigo": "TR",
-      "pais": "Türkiye",
+      "codigo": "SG",
+      "pais": "Singapore",
       "usuarios": 2
     },
     {
@@ -133,6 +123,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "PK",
+      "pais": "Pakistan",
+      "usuarios": 1
+    },
+    {
       "codigo": "PE",
       "pais": "Peru",
       "usuarios": 1
@@ -158,6 +153,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "TR",
+      "pais": "Türkiye",
+      "usuarios": 1
+    },
+    {
       "codigo": "UA",
       "pais": "Ukraine",
       "usuarios": 1
@@ -170,9 +170,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 2,
+    "hoy": 0,
     "total": 399,
-    "ultimos30Dias": 149,
-    "ultimos7Dias": 29
+    "ultimos30Dias": 141,
+    "ultimos7Dias": 27
   }
 }
