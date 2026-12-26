@@ -1,16 +1,16 @@
 {
-  "actualizadoEn": "2026-12-25T12:43:03.907Z",
+  "actualizadoEn": "2026-12-26T09:47:17.185Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 52
+      "usuarios": 51
     },
     {
       "codigo": "BR",
       "pais": "Brazil",
-      "usuarios": 13
+      "usuarios": 12
     },
     {
       "codigo": "DO",
@@ -18,13 +18,13 @@
       "usuarios": 9
     },
     {
-      "codigo": "HK",
-      "pais": "Hong Kong",
-      "usuarios": 8
-    },
-    {
       "codigo": "GB",
       "pais": "United Kingdom",
+      "usuarios": 9
+    },
+    {
+      "codigo": "HK",
+      "pais": "Hong Kong",
       "usuarios": 8
     },
     {
@@ -48,21 +48,6 @@
       "usuarios": 4
     },
     {
-      "codigo": "RO",
-      "pais": "Romania",
-      "usuarios": 3
-    },
-    {
-      "codigo": "TN",
-      "pais": "Tunisia",
-      "usuarios": 3
-    },
-    {
-      "codigo": "VE",
-      "pais": "Venezuela",
-      "usuarios": 3
-    },
-    {
       "codigo": "AR",
       "pais": "Argentina",
       "usuarios": 2
@@ -78,18 +63,28 @@
       "usuarios": 2
     },
     {
+      "codigo": "RO",
+      "pais": "Romania",
+      "usuarios": 2
+    },
+    {
       "codigo": "SG",
       "pais": "Singapore",
       "usuarios": 2
     },
     {
-      "codigo": "AO",
-      "pais": "Angola",
-      "usuarios": 1
+      "codigo": "TN",
+      "pais": "Tunisia",
+      "usuarios": 2
     },
     {
-      "codigo": "AU",
-      "pais": "Australia",
+      "codigo": "VE",
+      "pais": "Venezuela",
+      "usuarios": 2
+    },
+    {
+      "codigo": "AO",
+      "pais": "Angola",
       "usuarios": 1
     },
     {
@@ -123,18 +118,8 @@
       "usuarios": 1
     },
     {
-      "codigo": "PK",
-      "pais": "Pakistan",
-      "usuarios": 1
-    },
-    {
       "codigo": "PE",
       "pais": "Peru",
-      "usuarios": 1
-    },
-    {
-      "codigo": "PH",
-      "pais": "Philippines",
       "usuarios": 1
     },
     {
@@ -153,11 +138,6 @@
       "usuarios": 1
     },
     {
-      "codigo": "TR",
-      "pais": "Türkiye",
-      "usuarios": 1
-    },
-    {
       "codigo": "UA",
       "pais": "Ukraine",
       "usuarios": 1
@@ -170,9 +150,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 3,
-    "total": 402,
-    "ultimos30Dias": 144,
-    "ultimos7Dias": 30
+    "hoy": 1,
+    "total": 403,
+    "ultimos30Dias": 136,
+    "ultimos7Dias": 29
   }
 }
