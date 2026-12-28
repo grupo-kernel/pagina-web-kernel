@@ -1,21 +1,16 @@
 {
-  "actualizadoEn": "2026-12-28T00:14:18.543Z",
+  "actualizadoEn": "2026-12-28T06:28:32.905Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 54
+      "usuarios": 55
     },
     {
       "codigo": "BR",
       "pais": "Brazil",
-      "usuarios": 12
-    },
-    {
-      "codigo": "GB",
-      "pais": "United Kingdom",
-      "usuarios": 10
+      "usuarios": 9
     },
     {
       "codigo": "DO",
@@ -25,6 +20,11 @@
     {
       "codigo": "HK",
       "pais": "Hong Kong",
+      "usuarios": 9
+    },
+    {
+      "codigo": "GB",
+      "pais": "United Kingdom",
       "usuarios": 9
     },
     {
@@ -63,16 +63,6 @@
       "usuarios": 2
     },
     {
-      "codigo": "SG",
-      "pais": "Singapore",
-      "usuarios": 2
-    },
-    {
-      "codigo": "TN",
-      "pais": "Tunisia",
-      "usuarios": 2
-    },
-    {
       "codigo": "VE",
       "pais": "Venezuela",
       "usuarios": 2
@@ -80,11 +70,6 @@
     {
       "codigo": "AO",
       "pais": "Angola",
-      "usuarios": 1
-    },
-    {
-      "codigo": "AZ",
-      "pais": "Azerbaijan",
       "usuarios": 1
     },
     {
@@ -103,11 +88,6 @@
       "usuarios": 1
     },
     {
-      "codigo": "JO",
-      "pais": "Jordan",
-      "usuarios": 1
-    },
-    {
       "codigo": "MA",
       "pais": "Morocco",
       "usuarios": 1
@@ -118,8 +98,8 @@
       "usuarios": 1
     },
     {
-      "codigo": "RO",
-      "pais": "Romania",
+      "codigo": "SG",
+      "pais": "Singapore",
       "usuarios": 1
     },
     {
@@ -150,9 +130,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 6,
-    "total": 409,
-    "ultimos30Dias": 141,
-    "ultimos7Dias": 31
+    "hoy": 0,
+    "total": 413,
+    "ultimos30Dias": 132,
+    "ultimos7Dias": 30
   }
 }
