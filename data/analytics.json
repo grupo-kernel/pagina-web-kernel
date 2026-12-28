@@ -1,16 +1,16 @@
 {
-  "actualizadoEn": "2026-12-28T06:28:32.905Z",
+  "actualizadoEn": "2026-12-28T17:04:29.351Z",
   "ok": true,
   "paises": [
     {
       "codigo": "US",
       "pais": "United States",
-      "usuarios": 55
+      "usuarios": 56
     },
     {
       "codigo": "BR",
       "pais": "Brazil",
-      "usuarios": 9
+      "usuarios": 10
     },
     {
       "codigo": "DO",
@@ -40,7 +40,7 @@
     {
       "codigo": "DE",
       "pais": "Germany",
-      "usuarios": 4
+      "usuarios": 5
     },
     {
       "codigo": "ES",
@@ -118,6 +118,11 @@
       "usuarios": 1
     },
     {
+      "codigo": "TR",
+      "pais": "Türkiye",
+      "usuarios": 1
+    },
+    {
       "codigo": "UA",
       "pais": "Ukraine",
       "usuarios": 1
@@ -130,9 +135,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 0,
-    "total": 413,
-    "ultimos30Dias": 132,
-    "ultimos7Dias": 30
+    "hoy": 3,
+    "total": 417,
+    "ultimos30Dias": 136,
+    "ultimos7Dias": 34
   }
 }
