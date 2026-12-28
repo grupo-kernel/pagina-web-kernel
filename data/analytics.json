@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-27T20:37:00.934Z",
+  "actualizadoEn": "2026-12-28T00:14:18.543Z",
   "ok": true,
   "paises": [
     {
@@ -13,6 +13,11 @@
       "usuarios": 12
     },
     {
+      "codigo": "GB",
+      "pais": "United Kingdom",
+      "usuarios": 10
+    },
+    {
       "codigo": "DO",
       "pais": "Dominican Republic",
       "usuarios": 9
@@ -20,11 +25,6 @@
     {
       "codigo": "HK",
       "pais": "Hong Kong",
-      "usuarios": 9
-    },
-    {
-      "codigo": "GB",
-      "pais": "United Kingdom",
       "usuarios": 9
     },
     {
@@ -150,9 +150,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 5,
-    "total": 408,
-    "ultimos30Dias": 140,
-    "ultimos7Dias": 30
+    "hoy": 6,
+    "total": 409,
+    "ultimos30Dias": 141,
+    "ultimos7Dias": 31
   }
 }
