@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2026-12-29T16:39:14.917Z",
+  "actualizadoEn": "2026-12-30T02:50:43.346Z",
   "ok": true,
   "paises": [
     {
@@ -20,7 +20,7 @@
     {
       "codigo": "GB",
       "pais": "United Kingdom",
-      "usuarios": 9
+      "usuarios": 10
     },
     {
       "codigo": "FR",
@@ -135,9 +135,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 4,
-    "total": 427,
-    "ultimos30Dias": 143,
-    "ultimos7Dias": 38
+    "hoy": 6,
+    "total": 428,
+    "ultimos30Dias": 144,
+    "ultimos7Dias": 40
   }
 }
