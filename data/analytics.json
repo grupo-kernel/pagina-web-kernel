@@ -1,5 +1,5 @@
 {
-  "actualizadoEn": "2027-01-01T11:55:12.862Z",
+  "actualizadoEn": "2027-01-01T19:08:28.957Z",
   "ok": true,
   "paises": [
     {
@@ -10,7 +10,7 @@
     {
       "codigo": "GB",
       "pais": "United Kingdom",
-      "usuarios": 12
+      "usuarios": 13
     },
     {
       "codigo": "DO",
@@ -70,6 +70,11 @@
     {
       "codigo": "AO",
       "pais": "Angola",
+      "usuarios": 1
+    },
+    {
+      "codigo": "AU",
+      "pais": "Australia",
       "usuarios": 1
     },
     {
@@ -135,9 +140,9 @@
   ],
   "propiedad": "546100922",
   "visitantes": {
-    "hoy": 2,
-    "total": 449,
-    "ultimos30Dias": 150,
-    "ultimos7Dias": 48
+    "hoy": 4,
+    "total": 451,
+    "ultimos30Dias": 152,
+    "ultimos7Dias": 50
   }
 }
